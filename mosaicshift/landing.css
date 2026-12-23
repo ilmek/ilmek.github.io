@@ -54,7 +54,7 @@ h1 em{color:var(--gold)}
 .try-head,.try-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:0 4px;color:var(--muted);font-size:15px}
 .try-head{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 .board{position:relative;display:grid;grid-template-columns:repeat(3,1fr);aspect-ratio:3/4;margin-top:12px;border-radius:16px;overflow:hidden;background:var(--bg2);user-select:none;-webkit-user-select:none}
-.piece{position:relative;border:0;padding:0;background:url(/mosaicshift/img/puzzle.jpg) 0 0/300% 400%;cursor:grab;touch-action:none;transition:transform .18s}
+.piece{position:relative;border:0;padding:0;background:url(/mosaicshift/img/puzzle.webp) 0 0/300% 400%;cursor:grab;touch-action:none;transition:transform .18s}
 .piece::after{content:"";position:absolute;inset:0;border:solid #fff;border-width:var(--e,1px);transition:border-width .25s}
 .piece.drag{z-index:3;cursor:grabbing;transition:none;box-shadow:0 14px 30px rgba(20,8,70,.5)}
 .piece.pick::after{border:4px solid var(--orange)}

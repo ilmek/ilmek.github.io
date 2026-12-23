@@ -5,8 +5,8 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--fg);font-family:"Work Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-h1,h2,h3,.brand,.plan-name,.st,.num,.btn,.prices b{font-family:var(--head);font-weight:400}
-:lang(tr) :is(h1,h2,h3,.brand,.plan-name,.st,.num,.btn,.prices b){font-weight:800}
+h1,h2,h3,.brand,.plan-name,.st,.num,.btn{font-family:var(--head);font-weight:400}
+:lang(tr) :is(h1,h2,h3,.brand,.plan-name,.st,.num,.btn){font-weight:800}
 a{color:inherit}
 img{max-width:100%;height:auto;display:block}
 .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
@@ -122,9 +122,6 @@ h2{font-size:clamp(32px,4.6vw,54px);line-height:1.1;margin-top:12px;max-width:76
 .plan ul{list-style:none;margin-top:22px;display:grid;gap:12px}
 .plan li{display:flex;gap:10px;align-items:flex-start;font-size:16px}
 .plan li svg{flex:none;width:20px;height:20px;color:var(--ok);margin-top:3px}
-.prices{display:grid;gap:8px;margin-top:22px}
-.prices div{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:15px}
-.prices b{font-size:19px}
 .note{color:var(--muted);font-size:14px;max-width:620px;margin:22px auto 0}
 .note a{color:var(--purple)}
 

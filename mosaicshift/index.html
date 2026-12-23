@@ -3,40 +3,127 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mosaic Shift — Picture puzzle for iPhone</title>
-<meta name="description" content="Swap the tiles, join the pieces and bring the picture back before time runs out. A picture puzzle game for iPhone.">
-<meta name="theme-color" content="#3A2699">
-<meta property="og:title" content="Mosaic Shift — Picture puzzle for iPhone">
-<meta property="og:description" content="Swap the tiles, join the pieces and bring the picture back before time runs out. A picture puzzle game for iPhone.">
-<meta property="og:image" content="https://ilmek.github.io/mosaicshift/icon.png">
-<link rel="icon" href="/mosaicshift/icon.png">
-<link rel="apple-touch-icon" href="/mosaicshift/icon.png">
-<link rel="canonical" href="https://ilmek.github.io/mosaicshift/">
+<title>Mosaic Shift — Photo puzzle for iPhone</title>
+<meta name="description" content="Real photos, cut into tiles. Drag to swap them, watch the right neighbours join, and restore the picture before time runs out.">
+<meta name="theme-color" content="#4B33C4">
+<meta property="og:title" content="Mosaic Shift — Photo puzzle for iPhone">
+<meta property="og:description" content="Real photos, cut into tiles. Drag to swap them, watch the right neighbours join, and restore the picture before time runs out.">
+<meta property="og:image" content="https://ilmek.github.io/mosaicshift/img/win.jpg">
 <link rel="alternate" hreflang="en" href="https://ilmek.github.io/mosaicshift/">
 <link rel="alternate" hreflang="tr" href="https://ilmek.github.io/mosaicshift/tr/">
-<link rel="alternate" hreflang="x-default" href="https://ilmek.github.io/mosaicshift/">
+<link rel="icon" href="/mosaicshift/icon.png">
+<link rel="apple-touch-icon" href="/mosaicshift/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&amp;family=Outfit:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/mosaicshift/landing.css">
+<link rel="canonical" href="https://ilmek.github.io/mosaicshift/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Mosaic Shift", "description": "Real photos, cut into tiles. Drag to swap them, watch the right neighbours join, and restore the picture before time runs out.", "url": "https://ilmek.github.io/mosaicshift/", "image": "https://ilmek.github.io/mosaicshift/icon.png", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "inLanguage": "en", "author": {"@type": "Person", "name": "Mert Karayel"}}</script>
 </head>
 <body>
-<header class="wrap"><a class="brand" href="/mosaicshift/"><img src="/mosaicshift/icon.png" alt="">Mosaic Shift</a><a class="lang" href="/mosaicshift/tr/" hreflang="tr" lang="tr">Türkçe</a></header>
-<main class="wrap">
-<h1>Swap the tiles.<br><span>Bring the picture back.</span></h1>
-<p class="lead">Every level is a picture in pieces. Drag tiles to swap them, join the ones that belong together, and finish before the clock does.</p>
-<p class="soon">Coming soon to the App Store</p>
-<div class="shots">
-<img src="/mosaicshift/img/home.jpg" alt="Home screen with the next picture to restore" width="640" height="1391">
-<img src="/mosaicshift/img/game.jpg" alt="A level in play: tiles waiting to be swapped" width="640" height="1391">
-<img src="/mosaicshift/img/gallery.jpg" alt="Gallery of restored pictures with their stars" width="640" height="1391">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap">
+<a class="brand" href="/mosaicshift/"><img src="/mosaicshift/icon.png" alt="">Mosaic Shift</a>
+<nav aria-label="Primary"><a href="#how">How it works</a><a href="#stars">Stars</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+<a class="lang" href="/mosaicshift/tr/" hreflang="tr" lang="tr">Türkçe</a>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<div>
+<span class="pill"><i></i>Coming soon · iPhone</span>
+<h1>Every photo is in pieces. <em>Put it back.</em></h1>
+<p class="lead">Mosaic Shift cuts a real photo into tiles and mixes them up. Drag tiles to swap them, watch the right neighbours join into blocks, and finish the picture before the clock does.</p>
+<div class="ctas"><span class="btn btn-primary" role="link" aria-disabled="true">Coming soon to the App Store</span><a class="btn btn-ghost" href="#try">Play a level now</a></div>
+<div class="trust"><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Free to play</span><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>No account needed</span><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Real photos</span></div>
 </div>
-<div class="feats">
-<div><h2>Pieces that stick</h2><p>Tiles that belong together join up and move as one.</p></div>
-<div><h2>Three handy boosters</h2><p>Freeze the clock, snap a tile into place, or peek at the picture.</p></div>
-<div><h2>A gallery of your own</h2><p>Every picture you restore goes on the wall. Replay it for more stars.</p></div>
+<div class="try" id="try" role="group" aria-label="Try a level" data-won="Picture restored!" data-tile="Tile" data-row="row" data-col="column">
+<div class="try-head"><span>Try one</span><span>3 × 4</span></div>
+<div class="board"></div>
+<p class="try-msg" aria-live="polite">Drag a tile onto another to swap them.</p>
+<div class="try-foot"><span>Moves: <b class="count">0</b></span><span><button type="button" class="link" id="solve">Solve it</button> <button type="button" class="link" id="again">Mix again</button></span></div>
 </div>
-<p class="note">Free to play, with ads and optional purchases.</p>
+</div></section>
+
+<section id="how"><div class="wrap">
+<div class="kicker">How it works</div><h2>From a jumble to a <em>picture</em></h2>
+<div class="steps"><div class="step-list"><button type="button" class="step on" aria-pressed="true" data-shot="/mosaicshift/img/game.jpg" data-alt="Level 39: a photo of a canal in Bruges, mixed up in 30 tiles"><span class="num">1</span><span><span class="st">Swap the tiles</span><span class="sp">Drag a tile onto another and they trade places. The clock starts with your first move.</span></span></button><button type="button" class="step" aria-pressed="false" data-shot="/mosaicshift/img/join.jpg" data-alt="Level 64 almost done: only two tiles are still in the wrong place"><span class="num">2</span><span><span class="st">Watch them join</span><span class="sp">Neighbours that belong together lock into a block and move as one.</span></span></button><button type="button" class="step" aria-pressed="false" data-shot="/mosaicshift/img/win.jpg" data-alt="Level complete: three stars and the restored photo of a pug in a blanket"><span class="num">3</span><span><span class="st">Restore the picture</span><span class="sp">Fill the whole board to win coins and stars. The photo goes into your gallery.</span></span></button></div>
+<div class="step-shot"><img id="stepShot" class="shot" src="/mosaicshift/img/game.jpg" alt="Level 39: a photo of a canal in Bruges, mixed up in 30 tiles" width="660" height="1434" loading="lazy" aria-live="polite"></div></div>
+</div></section>
+
+<section id="stars" class="alt"><div class="wrap split">
+<img class="shot reveal" src="/mosaicshift/img/gallery.jpg" alt="The gallery: restored photos with their stars" width="660" height="1434" loading="lazy">
+<div><div class="kicker">Stars</div><h2>Every photo you finish <em>hangs on your wall</em></h2><p class="sub">Your gallery keeps each restored picture with its best stars. Tap one to play it again and beat your time.</p>
+<ul class="types">
+<li><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></span><div><b>Three stars</b><span>At least 40% of the time left, with no boosters.</span></div></li>
+<li><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></span><div><b>Two stars</b><span>At least 20% of the time left, or a quick win with a booster.</span></div></li>
+<li><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></span><div><b>One star</b><span>You restored it. That always counts.</span></div></li>
+</ul></div>
+</div></section>
+
+<section id="features"><div class="wrap">
+<div class="kicker">Features</div><h2>Easy to learn, <em>hard to put down</em></h2>
+<div class="cards">
+<article class="card reveal"><div class="ico photo"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="M4 18l5-5 4 4 3-3 4 4"/></svg></div><h3>Real photos</h3><p>Cities, forests, animals, sea. A new photo on every level.</p></article>
+<article class="card reveal"><div class="ico join"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/><path d="M14 7h4v3M10 17H6v-3"/></svg></div><h3>Blocks that stick</h3><p>Joined tiles stay together, so the board gets clearer as you go.</p></article>
+<article class="card reveal"><div class="ico clock"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9"/></svg></div><h3>Freeze</h3><p>Stops the clock for ten seconds when it gets tight.</p></article>
+<article class="card reveal"><div class="ico snap"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4v8a6 6 0 0 0 12 0V4h-4v8a2 2 0 0 1-4 0V4z"/><path d="M6 8h4M14 8h4"/></svg></div><h3>Snap</h3><p>Sends one tile straight to its place.</p></article>
+<article class="card reveal"><div class="ico peek"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5"/></svg></div><h3>Peek</h3><p>Shows the finished picture for a moment.</p></article>
+<article class="card reveal"><div class="ico ice"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5"/></svg></div><h3>Frozen tiles</h3><p>Some tiles are stuck in ice. Join others to thaw them.</p></article>
+<article class="card reveal"><div class="ico crown"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18h16M4 15l-1-8 5 4 4-6 4 6 5-4-1 8z"/></svg></div><h3>Masterpieces</h3><p>Every tenth level is a harder one with less time.</p></article>
+<article class="card reveal"><div class="ico heart"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></svg></div><h3>A gentle start</h3><p>You can't lose a life until you're past level 15.</p></article>
+</div>
+</div></section>
+
+<section id="screens" class="alt"><div class="wrap">
+<div class="kicker">Inside the game</div><h2>Take a look</h2>
+<div class="gallery" tabindex="0" aria-label="Take a look"><img src="/mosaicshift/img/home.jpg" alt="Home screen with the next photo" width="660" height="1434" loading="lazy"><img src="/mosaicshift/img/game.jpg" alt="A new level" width="660" height="1434" loading="lazy"><img src="/mosaicshift/img/join.jpg" alt="A level almost solved" width="660" height="1434" loading="lazy"><img src="/mosaicshift/img/win.jpg" alt="Level complete" width="660" height="1434" loading="lazy"><img src="/mosaicshift/img/gallery.jpg" alt="The gallery" width="660" height="1434" loading="lazy"><img src="/mosaicshift/img/shop.jpg" alt="The shop" width="660" height="1434" loading="lazy"></div>
+</div></section>
+
+<section id="pricing"><div class="wrap center">
+<div class="kicker">Pricing</div><h2>Free to play. <em>Ad-free</em> if you like.</h2>
+<div class="plans">
+<div class="plan reveal"><div class="plan-name">Free</div><div class="tagline">The whole game</div><ul>
+<li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Every level, with no paywall</span></li>
+<li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Two of each booster to start with, and coins from every win</span></li>
+<li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Ads between some levels after level 5</span></li>
+<li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Watch an ad for extra time or a life, only if you want to</span></li>
+</ul></div>
+<div class="plan hl reveal"><div class="plan-name">No Ads</div><div class="tagline">Pay once, keep it</div><ul>
+<li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>No ads at all</span></li>
+<li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>2× coins on every win</span></li>
+<li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Ad rewards without the ad</span></li>
+<li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Restores on a new iPhone with the same Apple Account</span></li>
+</ul>
+<div class="prices"><div><span>No Ads, with 500 coins</span><b>$4.99</b></div><div><span>No Ads Plus, with 3,000 coins and boosters</span><b>$9.99</b></div><div><span>Coin packs, from</span><b>$1.99</b></div></div></div>
+</div>
+<p class="note">US prices, planned for launch. The game shows the price in your local currency before you buy. No subscriptions. See the <a href="/mosaicshift/terms/">Terms of Use</a>.</p>
+</div></section>
+
+<section id="privacy" class="alt"><div class="wrap center">
+<div class="kicker">Privacy</div><h2>No account. <em>Your choice on tracking.</em></h2>
+<div class="privacy">
+<article class="card reveal"><div class="ico user"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/><path d="M3 3l18 18"/></svg></div><h3>Nothing to sign up for</h3><p>Open the game and play. No email, no password.</p></article>
+<article class="card reveal"><div class="ico phone"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div><h3>Progress stays on your phone</h3><p>Your level, stars and coins are saved on your iPhone, not on our servers.</p></article>
+<article class="card reveal"><div class="ico shield"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/></svg></div><h3>You decide about tracking</h3><p>Ads come from Google. Say no to tracking and the game works just the same.</p></article>
+</div>
+<p class="note"><a href="/mosaicshift/privacy/">Read the Privacy Policy</a></p>
+</div></section>
+
+<section id="faq"><div class="wrap center">
+<div class="kicker">FAQ</div><h2>Questions, <em>answered</em></h2>
+<div class="faq">
+<details><summary>When does it come out?</summary><p>Soon. The game is in testing now. This page will have the App Store link on launch day.</p></details>
+<details><summary>Is it free?</summary><p>Yes. You can play every level without paying. The free game shows ads between some levels, and coins and boosters are optional purchases.</p></details>
+<details><summary>What does No Ads remove?</summary><p>All ads, forever. Rewards that normally need an ad come without one, and every win pays double coins. To get it back on a new phone, open the Shop and tap Restore purchases. See <a href="/mosaicshift/support/">Support</a>.</p></details>
+<details><summary>Do I need the internet?</summary><p>Photos are downloaded, so new levels need a connection. Without one, the game gives you a picture drawn on your phone instead.</p></details>
+<details><summary>What happens when I run out of lives?</summary><p>A new life arrives every 30 minutes. You can also refill with coins or watch an ad. Until you're past level 15 you can't lose any.</p></details>
+<details><summary>Which languages does it support?</summary><p>The game is in English.</p></details>
+</div>
+</div></section>
+
+<div class="final reveal"><h2>Your first photo is <em>waiting</em>.</h2><p>Mosaic Shift is coming to iPhone.</p>
+<div class="ctas"><span class="btn btn-primary" role="link" aria-disabled="true">Coming soon to the App Store</span></div></div>
 </main>
-<footer class="wrap"><a href="/mosaicshift/privacy/">Privacy</a><a href="/mosaicshift/terms/">Terms</a><a href="/mosaicshift/support/">Support</a><span>© 2026 Mert Karayel</span></footer>
+<footer><div class="wrap"><span>© 2026 Mert Karayel · <a href="mailto:mertkarayel94@hotmail.com">mertkarayel94@hotmail.com</a></span><nav><a href="/mosaicshift/privacy/">Privacy</a><a href="/mosaicshift/terms/">Terms</a><a href="/mosaicshift/support/">Support</a></nav><p class="credit">Photos: Linh Nguyen, Matthew Wiebe, Christian Joudrey, Mike Petrucci, Gian-Reto Tarnutzer, Autumn Mott, Todd DeSantis on Unsplash, via Lorem Picsum.</p></div></footer>
+<script src="/mosaicshift/landing.js"></script>
 </body>
 </html>
